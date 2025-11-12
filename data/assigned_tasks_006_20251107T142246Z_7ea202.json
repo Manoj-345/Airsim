@@ -1,0 +1,11 @@
+{
+  "generated_at": "2025-11-07T14:23:40.530141",
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Sensor Verification & Logging",
+      "description": "Check distance sensor connectivity and enable logging. Re-run short flights to confirm readings.",
+      "difficulty": "easy"
+    }
+  ]
+}

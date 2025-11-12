@@ -1,0 +1,80 @@
+<!doctype html>
+<html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Flight Session Report</title>
+<style>
+
+    body{font-family:Inter,Arial,Helvetica,sans-serif;margin:28px;color:#111;background:#fbfbfb}
+    .container{max-width:1100px;margin:0 auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 6px 22px rgba(20,20,20,0.06)}
+    h1{margin:0 0 6px 0;font-size:26px}
+    .meta{color:#555;font-size:14px;margin-bottom:12px}
+    .row{display:flex;gap:16px;flex-wrap:wrap}
+    .col{flex:1 1 300px}
+    .metrics{background:#f7f9fb;border-left:4px solid #2b7cff;padding:12px;border-radius:6px}
+    table.metrics-table{width:100%;border-collapse:collapse}
+    table.metrics-table td{padding:6px 8px;border-bottom:1px solid #efefef}
+    .tasks{background:#fff8f0;border-left:4px solid #f2a900;padding:12px;border-radius:6px}
+    .plots{margin-top:14px;display:grid;grid-template-columns:1fr;gap:12px}
+    .thumbs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:8px}
+    .thumb{border:1px solid #e6e6e6;padding:8px;border-radius:6px;background:#fff}
+    .thumb img{width:100%;height:auto;border-radius:4px;display:block}
+    .cta{display:inline-block;padding:8px 12px;background:#0b63d6;color:#fff;border-radius:6px;text-decoration:none;margin-top:8px}
+    .small{font-size:13px;color:#666}
+    @media(max-width:900px){ .row{flex-direction:column} .thumbs{grid-template-columns:1fr} }
+    
+</style></head><body>
+<div class='container'>
+<h1>Flight Session Report</h1>
+<div class='meta'><strong>Session:</strong> 006_20251107T142246Z_7ea202 &nbsp; <strong>Generated:</strong> 2025-11-07T14:23:41.619054 UTC</div>
+<div class='row'>
+<div class='col metrics'>
+<h3 style='margin-top:0'>Session Metrics</h3>
+<table class='metrics-table'>
+<tr><td style='width:55%'><strong>collisions</strong></td><td style='text-align:right'>0</td></tr>
+<tr><td style='width:55%'><strong>near_misses</strong></td><td style='text-align:right'>0</td></tr>
+<tr><td style='width:55%'><strong>avg_distance</strong></td><td style='text-align:right'>None</td></tr>
+<tr><td style='width:55%'><strong>pos_variance</strong></td><td style='text-align:right'>0.0068</td></tr>
+<tr><td style='width:55%'><strong>commands_count</strong></td><td style='text-align:right'>935</td></tr>
+<tr><td style='width:55%'><strong>rows</strong></td><td style='text-align:right'>935</td></tr>
+<tr><td style='width:55%'><strong>distance_missing</strong></td><td style='text-align:right'>935</td></tr>
+</table>
+</div>
+<div class='col tasks'>
+<h3 style='margin-top:0'>Assigned Tasks</h3>
+<div style='margin-bottom:10px'><strong>Sensor Verification & Logging</strong><div class='small'>Check distance sensor connectivity and enable logging. Re-run short flights to confirm readings.</div><div class='small'><em>Difficulty:</em> easy</div></div>
+</div></div>
+<h3 style='margin-top:18px'>Visualizations</h3>
+<div style='text-align:center'><a href='006_20251107T142246Z_7ea202_combined_report.png' target='_blank'><img src='006_20251107T142246Z_7ea202_combined_report.png' alt='Combined' style='max-width:100%;border:1px solid #e8e8e8;border-radius:6px'></a></div>
+<div class='thumbs'>
+<div class='thumb'>
+<div style='font-weight:600;margin-bottom:6px'>Path (X vs Y)</div>
+<a href='006_20251107T142246Z_7ea202_path_xy.png' target='_blank'><img src='006_20251107T142246Z_7ea202_path_xy.png' alt='Path (X vs Y)'></a>
+<div style='margin-top:8px'><a class='cta' href='006_20251107T142246Z_7ea202_path_xy.png' target='_blank'>Open full image</a></div>
+</div>
+<div class='thumb'>
+<div style='font-weight:600;margin-bottom:6px'>Altitude vs Time</div>
+<a href='006_20251107T142246Z_7ea202_altitude_time.png' target='_blank'><img src='006_20251107T142246Z_7ea202_altitude_time.png' alt='Altitude vs Time'></a>
+<div style='margin-top:8px'><a class='cta' href='006_20251107T142246Z_7ea202_altitude_time.png' target='_blank'>Open full image</a></div>
+</div>
+<div class='thumb'>
+<div style='font-weight:600;margin-bottom:6px'>Distance vs Time</div>
+<a href='006_20251107T142246Z_7ea202_distance_time.png' target='_blank'><img src='006_20251107T142246Z_7ea202_distance_time.png' alt='Distance vs Time'></a>
+<div style='margin-top:8px'><a class='cta' href='006_20251107T142246Z_7ea202_distance_time.png' target='_blank'>Open full image</a></div>
+</div>
+<div class='thumb'>
+<div style='font-weight:600;margin-bottom:6px'>Distance Histogram</div>
+<a href='006_20251107T142246Z_7ea202_distance_hist.png' target='_blank'><img src='006_20251107T142246Z_7ea202_distance_hist.png' alt='Distance Histogram'></a>
+<div style='margin-top:8px'><a class='cta' href='006_20251107T142246Z_7ea202_distance_hist.png' target='_blank'>Open full image</a></div>
+</div>
+</div>
+<div style='margin-top:14px'>
+<div class='small'>
+<strong>Files generated:</strong><br>
+- path_xy: <a href='006_20251107T142246Z_7ea202_path_xy.png' target='_blank'>006_20251107T142246Z_7ea202_path_xy.png</a><br>
+- altitude_time: <a href='006_20251107T142246Z_7ea202_altitude_time.png' target='_blank'>006_20251107T142246Z_7ea202_altitude_time.png</a><br>
+- distance_time: <a href='006_20251107T142246Z_7ea202_distance_time.png' target='_blank'>006_20251107T142246Z_7ea202_distance_time.png</a><br>
+- distance_hist: <a href='006_20251107T142246Z_7ea202_distance_hist.png' target='_blank'>006_20251107T142246Z_7ea202_distance_hist.png</a><br>
+- combined: <a href='006_20251107T142246Z_7ea202_combined_report.png' target='_blank'>006_20251107T142246Z_7ea202_combined_report.png</a><br>
+<br>- <a href='../data/flight_log_006_20251107T142246Z_7ea202.csv' download>Download raw CSV (flight_log_006_20251107T142246Z_7ea202.csv)</a>
+</div></div>
+<div style='margin-top:18px;font-size:12px;color:#888'>Generated by AI pilot training tool • export this page to PDF for project reports.</div>
+</div></body></html>

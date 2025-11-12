@@ -1,0 +1,11 @@
+{
+  "generated_at": "2025-11-07T13:54:06.932797",
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Precision Hover & Navigation",
+      "description": "Practice hover for 60s within \u00b10.5m, then slow directional moves.",
+      "difficulty": "easy"
+    }
+  ]
+}
